@@ -1,6 +1,7 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [1.2.3](#123)
 - [1.2.2](#122)
 - [1.2.1](#121)
 - [1.2.0](#120)
@@ -19,6 +20,10 @@
 - [0.1](#01)
 
 </p></details>
+
+## [1.2.3][Top]
+
+- Updated the `Interface` version for _Retail_ to `90207`.
 
 ## [1.2.2][Top]
 
