@@ -1,11 +1,12 @@
+<a name="Top"></a>
 <details>
 <summary><strong>Contents</strong></summary><p>
 
-- [Authors](#Authors "Overview")
-  - [Including the Library](#Including-the-Library "Including the Library")
-  - [Referencing the Library](#Referencing-the-Library "Referencing the Library")
-- [Users](#Users "Users")
-  - [Manual Installation](#Manual-Installation "Manual Installation")
+- [Authors](#authors "Authors")
+  - [Including the Library](#including-the-library "Including the Library")
+  - [Referencing the Library](#referencing-the-library "Referencing the Library")
+- [Users](#users "Users")
+  - [Manual Installation](#manual-installation "Manual Installation")
 
 </p></details>
 
@@ -72,9 +73,9 @@ To install the library manually, follow the steps below. Note that this process 
 2. Extract the package to the appropriate directory:
     - **Retail:** `World of Warcraft\_retail_\Interface\AddOns`
     - **Classic:** `World of Warcraft\_classic_era_\Interface\AddOns`
-    - **TBC Classic:** `World of Warcraft\_classic_\Interface\AddOns`
+    - **Wrath Classic:** `World of Warcraft\_classic_\Interface\AddOns`
 
-[Links]: #
+[//]: # (Links)
 
 [Top]: #Top (Top of the Page)
 [Release]: https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets/releases (Latest Release)
