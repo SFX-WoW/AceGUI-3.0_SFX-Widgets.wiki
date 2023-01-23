@@ -1,6 +1,9 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [1.2.6](#126)
+- [1.2.5](#125)
+- [1.2.4](#124)
 - [1.2.3](#123)
 - [1.2.2](#122)
 - [1.2.1](#121)
@@ -21,9 +24,23 @@
 
 </p></details>
 
+## [1.2.6][Top]
+
+- Updated the `Interface` version for **Retail** to `100005`.
+- Updated the `Interface` version for **Wrath Classic** to `30401`.
+
+## [1.2.5][Top]
+
+- Updated the `Interface` version for **Retail** to `100002`.
+
+## [1.2.4][Top]
+
+- Removed the **TBC Classic** ToC file.
+- Updated the `Interface` version for **Retail** to `100000`.
+
 ## [1.2.3][Top]
 
-- Updated the `Interface` version for _Retail_ to `90207`.
+- Updated the `Interface` version for **Retail** to `90207`.
 
 ## [1.2.2][Top]
 
@@ -45,33 +62,33 @@
     - AceConfigDialog-3.0: Add three greater-than symbols in succession (`>>>`) to the `name` field `string`.
   - Both can headers can have their borders disabled.
 - `SFX-Info-URL` no longer uses `GameTooltip` for its tooltip.
-- Updated the `Interface` version for _Retail_ to `90205`.
+- Updated the `Interface` version for **Retail** to `90205`.
 
 ## [1.1.4][Top]
 
 - Updated the `Interface` version for _Classic_ to `11403`.
-- Updated the `Interface` version for _TBC Classic_ to `20504`.
+- Updated the `Interface` version for **TBC Classic** to `20504`.
 
 ## [1.1.3][Top]
 
-- Updated the `Interface` version for _Retail_ to `90200`.
+- Updated the `Interface` version for **Retail** to `90200`.
 - Updated the `Interface` version for _Classic_ to `11402`.
-- Updated the `Interface` version for _TBC Classic_ to `20503`.
+- Updated the `Interface` version for **TBC Classic** to `20503`.
 
 ## [1.1.2][Top]
 
 - Switched to a unified package.
-- Updated the `Interface` version for _Retail_ to `90105`.
+- Updated the `Interface` version for **Retail** to `90105`.
 - Updated the `Interface` version for _Classic_ to `11401`.
 
 ## [1.1.1][Top]
 
 - Updated the `Interface` version for _Classic_ to `11400`.
-- Updated the `Interface` version for _TBC Classic_ to `20502`.
+- Updated the `Interface` version for **TBC Classic** to `20502`.
 
 ## [1.1.0][Top]
 
-- Updated the `Interface` version for _Retail_ to `90100`.
+- Updated the `Interface` version for **Retail** to `90100`.
 
 ## [1.0.7][Top]
 
@@ -81,18 +98,18 @@
 
 ## [1.0.6][Top]
 
-- Updated the `Interface` version for _Retail_ to `90005`.
+- Updated the `Interface` version for **Retail** to `90005`.
 - Updated the `Interface` version for _Classic_ to `11306`.
 
 ## [1.0.5][Top]
 
 - Added `itIT` translations. (faniel80)
 - Updated `zhTW` translations. (RainbowUI)
-- Updated the `Interface` version for _Retail_ to `90002`.
+- Updated the `Interface` version for **Retail** to `90002`.
 
 ## [1.0.4][Top]
 
-- Updated the `Interface` version for _Retail_ to `90001`.
+- Updated the `Interface` version for **Retail** to `90001`.
 
 ## [1.0.3][Top]
 
@@ -108,7 +125,7 @@
 - Added `BackdropTemplate` support.
 - Added _Classic_ support.
 - Added the `X-WoWI-ID` ToC entry.
-- Updated the `Interface` version for _Retail_ to `80300`.
+- Updated the `Interface` version for **Retail** to `80300`.
 - Updated the `X-Website` ToC entry.
 
 ## [0.1][Top]

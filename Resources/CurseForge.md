@@ -49,7 +49,6 @@ To help translate this add-on, use the [localization system] on CurseForge. Alte
   - [Screenshots]
 - **Mirrors**
   - [GitHub]
-  - [CurseForge]
   - [Wago.io]
   - [WoW Interface]
 
@@ -73,7 +72,6 @@ To help translate this add-on, use the [localization system] on CurseForge. Alte
 [Screenshots]: https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets/wiki/Screenshots (View the Screenshots)
 
 [GitHub]: https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets (View on GitHub)
-[CurseForge]: https://www.curseforge.com/wow/addons/sfx-widgets (View on CurseForge)
 [Wago.io]: https://addons.wago.io/addons/acegui-30-sfx-widgets (View on Wago.io)
 [WoW Interface]: https://www.wowinterface.com/downloads/info25658 (View on WoW Interface)
 
