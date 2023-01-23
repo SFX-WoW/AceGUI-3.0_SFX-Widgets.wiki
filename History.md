@@ -67,24 +67,24 @@
 
 ## [1.1.4][Top]
 
-- Updated the `Interface` version for _Classic_ to `11403`.
+- Updated the `Interface` version for **Classic Era** to `11403`.
 - Updated the `Interface` version for **TBC Classic** to `20504`.
 
 ## [1.1.3][Top]
 
 - Updated the `Interface` version for **Retail** to `90200`.
-- Updated the `Interface` version for _Classic_ to `11402`.
+- Updated the `Interface` version for **Classic Era** to `11402`.
 - Updated the `Interface` version for **TBC Classic** to `20503`.
 
 ## [1.1.2][Top]
 
 - Switched to a unified package.
 - Updated the `Interface` version for **Retail** to `90105`.
-- Updated the `Interface` version for _Classic_ to `11401`.
+- Updated the `Interface` version for **Classic Era** to `11401`.
 
 ## [1.1.1][Top]
 
-- Updated the `Interface` version for _Classic_ to `11400`.
+- Updated the `Interface` version for **Classic Era** to `11400`.
 - Updated the `Interface` version for **TBC Classic** to `20502`.
 
 ## [1.1.0][Top]
@@ -95,12 +95,12 @@
 
 - Added _Burning Crusade Classic_ support.
 - Added Wago.io support.
-- Updated the `Interface` version for _Classic_ to `11307`.
+- Updated the `Interface` version for **Classic Era** to `11307`.
 
 ## [1.0.6][Top]
 
 - Updated the `Interface` version for **Retail** to `90005`.
-- Updated the `Interface` version for _Classic_ to `11306`.
+- Updated the `Interface` version for **Classic Era** to `11306`.
 
 ## [1.0.5][Top]
 
@@ -124,7 +124,7 @@
 ## [1.0.0][Top]
 
 - Added `BackdropTemplate` support.
-- Added _Classic_ support.
+- Added **Classic Era** support.
 - Added the `X-WoWI-ID` ToC entry.
 - Updated the `Interface` version for **Retail** to `80300`.
 - Updated the `X-Website` ToC entry.
