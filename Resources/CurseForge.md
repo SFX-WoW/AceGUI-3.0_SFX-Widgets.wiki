@@ -54,7 +54,6 @@ To help translate this add-on, use the [localization system] on CurseForge. Alte
 
 [//]: # (Links)
 
-[Build]: https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets/actions/workflows/build-release.yml (Build Status)
 [Discord]: https://discord.gg/DDVqkd6 (Join the Discord)
 [Twitter]: https://twitter.com/stormfxi (Follow on Twitter)
 [Sponsor]: https://github.com/sponsors/StormFX (Sponsor on GitHub)
@@ -77,7 +76,6 @@ To help translate this add-on, use the [localization system] on CurseForge. Alte
 
 [//]: # (Images)
 
-[SVG-Build]: https://img.shields.io/github/actions/workflow/status/SFX-WoW/AceGUI-3.0_SFX-Widgets/build-release.yml?label=Build&logo=github&logoColor=fff&style=flat-square
 [SVG-Discord]: https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/discord.json
 [SVG-Twitter]: https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/twitter.json
 [SVG-Sponsor]: https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/github-sponsor.json
