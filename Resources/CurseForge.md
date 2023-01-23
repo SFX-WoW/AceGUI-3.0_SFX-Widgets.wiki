@@ -21,9 +21,9 @@ This library adds the following widgets:
 
 This add-on requires third-party libraries.
 
-- [LibStub](https://www.curseforge.com/wow/addons/libstub "LibStub @ CurseForge") (_Included_)
+- [LibStub](https://www.curseforge.com/wow/addons/libstub "LibStub @ CurseForge") (Included)
 - [Ace-3.0][Ace3]
-  - [AceConfigDialog-3.0][Ace3] (_Optional_)
+  - [AceConfigDialog-3.0][Ace3] (Optional)
   - [AceGUI-3.0][Ace3]
 
 ## [Installation][Top]
@@ -36,11 +36,11 @@ The [Ace-3.0 Development Team][Ace3].
 
 ## [Feedback][Top]
 
-For bug reports and suggestions, use the [issue tracker]. Direct any questions or comments to [Discord].
+For bug reports and suggestions, use the [issue tracker] on GitHub. Direct any questions or comments to [Discord].
 
 ## [Localization][Top]
 
-To help translate this add-on, use the [localization system] on CurseForge. Alternatively, you can use the [issue tracker].
+To help translate this add-on, use the [localization system]. Alternatively, you can use the [issue tracker] on GitHub.
 
 ## [Links][Top]
 
