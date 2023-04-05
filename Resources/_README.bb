@@ -1,4 +1,4 @@
-[url="https://discord.gg/DDVqkd6"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/discord.json[/img][/url] [url="https://twitter.com/stormfxi"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/twitter.json[/img][/url] [url="https://github.com/sponsors/StormFX"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/github-sponsor.json[/img][/url] [url="https://www.paypal.me/stormfxi"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/paypal.json[/img][/url]
+[url="https://discord.gg/7MTWRgDzz8"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/discord.json[/img][/url] [url="https://twitter.com/stormfxi"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/twitter.json[/img][/url] [url="https://github.com/sponsors/StormFX"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/github-sponsor.json[/img][/url] [url="https://www.paypal.me/stormfxi"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/paypal.json[/img][/url]
 
 [size="4"][color="orange"]About[/color][/size]
 
@@ -38,7 +38,7 @@ The [url="https://www.curseforge.com/wow/addons/ace3"]Ace-3.0 Development Team[/
 
 [size="4"][color="orange"]Feedback[/color][/size]
 
-For bug reports and suggestions, use the [url="https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets/issues"]issue tracker[/url]. Direct any questions or comments to [url="https://discord.gg/DDVqkd6"]Discord[/url].
+For bug reports and suggestions, use the [url="https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets/issues"]issue tracker[/url]. Direct any questions or comments to [url="https://discord.gg/7MTWRgDzz8"]Discord[/url].
 
 [size="4"][color="orange"]Localization[/color][/size]
 
