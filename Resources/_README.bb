@@ -42,7 +42,7 @@ For bug reports and suggestions, use the [url="https://github.com/SFX-WoW/AceGUI
 
 [size="4"][color="orange"]Localization[/color][/size]
 
-To help translate this add-on, use the [url="https://www.curseforge.com/wow/addons/sfx-widgets/localization"]localization system[/url] on CurseForge. Alternatively, you can use the [url="https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets/issues"]issue tracker[/url].
+To help translate this add-on, use the [url="https://www.curseforge.com/wow/addons/sfx-widgets/localization"]localization system[/url]. Alternatively, you can use the [url="https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets/issues"]issue tracker[/url].
 
 [size="4"][color="orange"]Links[/color][/size]
 
@@ -56,5 +56,4 @@ To help translate this add-on, use the [url="https://www.curseforge.com/wow/addo
 [*] [url="https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets"]GitHub[/url]
 [*] [url="https://www.curseforge.com/wow/addons/sfx-widgets"]CurseForge[/url]
 [*] [url="https://addons.wago.io/addons/acegui-30-sfx-widgets"]Wago.io[/url]
-[*] [url="https://www.wowinterface.com/downloads/info25658"]WoW Interface[/url]
 [/list]
