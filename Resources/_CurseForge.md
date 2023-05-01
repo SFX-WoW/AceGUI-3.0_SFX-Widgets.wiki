@@ -1,3 +1,4 @@
+<a name="Top"></a>
 [![Discord][SVG-Discord]][Discord]
 [![Twitter][SVG-Twitter]][Twitter]
 [![Sponsor][SVG-Sponsor]][Sponsor]
