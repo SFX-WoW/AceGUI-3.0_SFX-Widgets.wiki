@@ -36,11 +36,11 @@ The [Ace-3.0 Development Team][Ace3].
 
 ## [Feedback][Top]
 
-For bug reports and suggestions, use the [issue tracker] on GitHub. Direct any questions or comments to [Discord].
+For bug reports and suggestions, use the [issue tracker]. Direct any questions or comments to [Discord].
 
 ## [Localization][Top]
 
-To help translate this add-on, use the [localization system]. Alternatively, you can use the [issue tracker] on GitHub.
+To help translate this add-on, use the [localization system]. Alternatively, you can use the [issue tracker].
 
 ## [Links][Top]
 
