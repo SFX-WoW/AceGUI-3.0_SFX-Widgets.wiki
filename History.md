@@ -2,6 +2,9 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [1.2.9](#129)
+- [1.2.8](#128)
+- [1.2.7](#127)
 - [1.2.6](#126)
 - [1.2.5](#125)
 - [1.2.4](#124)
@@ -24,6 +27,20 @@
 - [0.1](#01)
 
 </p></details>
+
+## [1.2.9][Top]
+
+- Added an `IconTexture` for the **AddOns** menu. (#62)
+- Updated `koKR`. (HanaKiki)(#61)
+- Updated the `Interface` version for **Retail** to `100100`. (#63)
+
+## [1.2.8][Top]
+
+- Updated the `Interface` version for **Retail** to `100007`.
+
+## [1.2.7][Top]
+
+- Addressed the renaming of `SetPointByName`to `SetPoint` in **Retail** and **Wrath Classic**.
 
 ## [1.2.6][Top]
 
