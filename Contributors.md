@@ -1,16 +1,17 @@
+<a name="Top"></a>
 <details>
 <summary><strong>Contents</strong></summary><p>
 
-- [Overview](#Overview "Overview")
-- [Translators](#Translators "Translators")
-  - [Chinese](#Chinese "Chinese")
-  - [Italian](#Italian "Italian")
-  - [Russian](#Russian "Russian")
-  <!-- - [French](#French "French") -->
-  <!-- - [German](#German "German") -->
-  <!-- - [Korean](#Korean "Korean") -->
-  <!-- - [Portuguese](#Portuguese "Portuguese") -->
-  <!-- - [Spanish](#Spanish "Spanish") -->
+- [Overview](#overview)
+- [Translators](#translators)
+  - [Chinese](#chinese)
+  - [Italian](#italian)
+  - [Korean](#korean)
+  - [Russian](#russian)
+  <!-- - [French](#french) -->
+  <!-- - [German](#german) -->
+  <!-- - [Portuguese](#portuguese) -->
+  <!-- - [Spanish](#spanish) -->
 
 </p></details>
 
@@ -29,10 +30,14 @@ This page serves to recognize those who have contributed to this project. To add
 
 - [Faniel80](https://www.curseforge.com/members/Faniel80 "Faniel80 @ CurseForge")
 
+#### Korean
+
+[![HanaKiki](https://github.com/stephenjang.png?size=50)](https://github.com/stephenjang "HanaKiki @ GitHub")
+
 #### Russian
 
 - [Doomstep_](https://www.curseforge.com/members/Doomstep_ "Doomstep_ @ CurseForge")
 
-[Links]: #
+[//]: # (Links)
 
 [Top]: #Top (Top of the Page)
