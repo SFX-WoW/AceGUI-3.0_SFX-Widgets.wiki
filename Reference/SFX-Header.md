@@ -1,10 +1,11 @@
+<a name="Top"></a>
 <details>
 <summary><strong>Contents</strong></summary><p>
 
-- [Overview](#Overview "Overview")
-- [Usage](#Usage "Usage")
-  - [AceGUI-3.0](#AceGUI-30 "AceGUI-3.0")
-  - [AceConfigDialog-3.0](#AceConfigDialog-30 "AceConfigDialog-3.0")
+- [Overview](#overview)
+- [Usage](#usage)
+  - [AceGUI-3.0](#acegui-30)
+  - [AceConfigDialog-3.0](#aceconfigdialog-30)
 
 </p></details>
 
@@ -40,11 +41,11 @@ The `SFX-Header` widget supports the following widget methods.
 
 | Method | Parameter | Default | Description |
 | :----- | :--: | :------ | :---------- |
-| `:SetCenter` | _boolean_ | `nil` | Sets the text alignment. <sup>[[1]](#Notes "See the notes.")</sup> |
-| `:SetDisabled` | _boolean_ | `nil` | Sets the disabled state. <sup>[[2]](#Notes "See the notes.")</sup> |
-| `:SetText` | _string_ | `""` | Sets the header text. <sup>[[3]](#Notes "See the notes.")</sup> |
+| `:SetCenter` | _boolean_ | `nil` | Sets the text alignment. <sup>[[1]](#notes "See the notes.")</sup> |
+| `:SetDisabled` | _boolean_ | `nil` | Sets the disabled state. <sup>[[2]](#notes "See the notes.")</sup> |
+| `:SetText` | _string_ | `""` | Sets the header text. <sup>[[3]](#notes "See the notes.")</sup> |
 
-#### Notes
+#### notes
 
 1. To center the text, pass `true` to the `SetCenter` method.
 2. When disabled, the border will be hidden.
@@ -81,8 +82,8 @@ The `SFX-Header` widget supports the standard `header` control fields.
 | Field | Type | Value | Description |
 | :---- | :--: | :---- | :---------- |
 | `dialogControl` | _string_ | `"SFX-Header"` | Sets the widget type. This must be set to `"SFX-Header"`. |
-| `disabled` | _boolean_ | `nil` | Optional. Sets the disabled state. <sup>[[1]](#Notes-1 "See the notes.")</sup> |
-| `name` | _string_ | `"Header Text"` | The header text. <sup>[[2]](#Notes-1 "See the notes.")</sup> <sup>[[3]](#Notes-1 "See the notes.")</sup> |
+| `disabled` | _boolean_ | `nil` | Optional. Sets the disabled state. <sup>[[1]](#notes-1 "See the notes.")</sup> |
+| `name` | _string_ | `"Header Text"` | The header text. <sup>[[2]](#notes-1 "See the notes.")</sup> <sup>[[3]](#notes-1 "See the notes.")</sup> |
 | `type` | _string_ | `"input"` | Sets the control type. This must be set to `"header"`. |
 
 #### Notes
@@ -91,7 +92,7 @@ The `SFX-Header` widget supports the standard `header` control fields.
 2. To center the header's text, add three consecutive greater-than symbols (`>>>`) to the `name` string. Note that all occurrences of this pattern will be removed.
 3. If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
 
-[Links]: #
+[//]: # (Links)
 
 [Top]: #Top (Top of the Page)
 
