@@ -2,11 +2,11 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
-- [Authors](#authors "Authors")
-  - [Including the Library](#including-the-library "Including the Library")
-  - [Referencing the Library](#referencing-the-library "Referencing the Library")
+- [Authors](#authors)
+  - [Including the Library](#including-the-library)
+  - [Referencing the Library](#referencing-the-library)
 - [Users](#users "Users")
-  - [Manual Installation](#manual-installation "Manual Installation")
+  - [Manual Installation](#manual-installation)
 
 </p></details>
 
@@ -72,7 +72,7 @@ To install the library manually, follow the steps below. Note that this process 
 1. Download the [latest release][Release].
 2. Extract the package to the appropriate directory:
     - **Retail:** `World of Warcraft\_retail_\Interface\AddOns`
-    - **Classic:** `World of Warcraft\_classic_era_\Interface\AddOns`
+    - **Classic Era:** `World of Warcraft\_classic_era_\Interface\AddOns`
     - **Wrath Classic:** `World of Warcraft\_classic_\Interface\AddOns`
 
 [//]: # (Links)
