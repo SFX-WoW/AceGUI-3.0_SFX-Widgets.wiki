@@ -13,10 +13,6 @@
 
 The `SFX-Header` widget adds a header with left-aligned text and a vertically-centered border. The alignment of the text and the visibility of the border can be adjusted.
 
-<!--#### Example
-
-![SFX-Header](img/sfx-header.png)-->
-
 ## [Usage][Top]
 
 The `SFX-Header` widget can be used as a standard [AceGUI-3.0] widget or can be referenced in an [AceConfig-3.0] options table.
@@ -34,7 +30,7 @@ frame:AddChild(header)
 ```
 
 > [!NOTE]
-> _Reference: [AceGUI-3.0 Tutorial](https://www.curseforge.com/wow/addons/ace3/pages/ace-gui-3-0-tutorial "AceGUI-3.0 Tutorial")_
+> Reference: [AceGUI-3.0 Tutorial](https://www.curseforge.com/wow/addons/ace3/pages/ace-gui-3-0-tutorial "AceGUI-3.0 Tutorial")
 
 #### Methods
 
@@ -75,7 +71,7 @@ local Options = {
 ```
 
 > [!NOTE]
-> _Reference: [AceConfig-3.0 Options Tables](https://www.curseforge.com/wow/addons/ace3/pages/ace-config-3-0-options-tables "AceConfig-3.0 Options Tables")_
+> Reference: [AceConfig-3.0 Options Tables](https://www.curseforge.com/wow/addons/ace3/pages/ace-config-3-0-options-tables "AceConfig-3.0 Options Tables")
 
 #### Fields
 
