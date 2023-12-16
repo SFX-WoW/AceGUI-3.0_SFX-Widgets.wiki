@@ -55,41 +55,41 @@
 
 ## [1.2.8][Top]
 
-- Updated the `Interface` version for **Retail** to `100007`.
+- Updated the `Interface` version for **Retail** to `100007`. (#59)
 
 ## [1.2.7][Top]
 
-- Addressed the renaming of `SetPointByName`to `SetPoint` in **Retail** and **Wrath Classic**.
+- Addressed the renaming of `SetPointByName`to `SetPoint` in **Retail** and **Wrath Classic**. (#57)
 
 ## [1.2.6][Top]
 
-- Updated the `Interface` version for **Retail** to `100005`.
-- Updated the `Interface` version for **Wrath Classic** to `30401`.
+- Updated the `Interface` version for **Retail** to `100005`. (#56)
+- Updated the `Interface` version for **Wrath Classic** to `30401`. (#55)
 
 ## [1.2.5][Top]
 
-- Updated the `Interface` version for **Retail** to `100002`.
+- Updated the `Interface` version for **Retail** to `100002`. (#54)
 
 ## [1.2.4][Top]
 
 - Removed the **TBC Classic** ToC file.
-- Updated the `Interface` version for **Retail** to `100000`.
+- Updated the `Interface` version for **Retail** to `100000`. (#53)
 
 ## [1.2.3][Top]
 
-- Updated the `Interface` version for **Retail** to `90207`.
+- Updated the `Interface` version for **Retail** to `90207`. (#52)
 
 ## [1.2.2][Top]
 
-- Added _Wrath of the Lich King Classic_ support.
+- Added **Wrath Classic** support. (#51)
 
 ## [1.2.1][Top]
 
-- The right text for the `SFX-Info` widget will now automatically wrap if the text is too long.
+- The right text for the `SFX-Info` widget will now automatically wrap if the text is too long. (#50)
 
 ## [1.2.0][Top]
 
-- Added two new header widgets:
+- Added two new header widgets: (#49)
   - `SFX-Header`
     - Has a "strike-through" border style.
   - `SFX-Header-II`
@@ -98,40 +98,40 @@
     - AceGUI: `:SetCenter([true])`
     - AceConfigDialog-3.0: Add three greater-than symbols in succession (`>>>`) to the `name` field `string`.
   - Both can headers can have their borders disabled.
-- `SFX-Info-URL` no longer uses `GameTooltip` for its tooltip.
-- Updated the `Interface` version for **Retail** to `90205`.
+- `SFX-Info-URL` no longer uses `GameTooltip` for its tooltip. (#48)
+- Updated the `Interface` version for **Retail** to `90205`. (#47)
 
 ## [1.1.4][Top]
 
-- Updated the `Interface` version for **Classic Era** to `11403`.
-- Updated the `Interface` version for **TBC Classic** to `20504`.
+- Updated the `Interface` version for **Classic Era** to `11403`. (#44)
+- Updated the `Interface` version for **TBC Classic** to `20504`. (45)
 
 ## [1.1.3][Top]
 
-- Updated the `Interface` version for **Retail** to `90200`.
-- Updated the `Interface` version for **Classic Era** to `11402`.
-- Updated the `Interface` version for **TBC Classic** to `20503`.
+- Updated the `Interface` version for **Retail** to `90200`. (#43)
+- Updated the `Interface` version for **Classic Era** to `11402`. (#41)
+- Updated the `Interface` version for **TBC Classic** to `20503`. (#42)
 
 ## [1.1.2][Top]
 
 - Switched to a unified package.
-- Updated the `Interface` version for **Retail** to `90105`.
-- Updated the `Interface` version for **Classic Era** to `11401`.
+- Updated the `Interface` version for **Retail** to `90105`. (#39)
+- Updated the `Interface` version for **Classic Era** to `11401`. (#38)
 
 ## [1.1.1][Top]
 
-- Updated the `Interface` version for **Classic Era** to `11400`.
-- Updated the `Interface` version for **TBC Classic** to `20502`.
+- Updated the `Interface` version for **Classic Era** to `11400`. (#36)
+- Updated the `Interface` version for **TBC Classic** to `20502`. (#37)
 
 ## [1.1.0][Top]
 
-- Updated the `Interface` version for **Retail** to `90100`.
+- Updated the `Interface` version for **Retail** to `90100`. (#35)
 
 ## [1.0.7][Top]
 
-- Added _Burning Crusade Classic_ support.
-- Added Wago.io support.
-- Updated the `Interface` version for **Classic Era** to `11307`.
+- Added **TBC Classic** support. (#32)
+- Added Wago.io support. (#31)
+- Updated the `Interface` version for **Classic Era** to `11307`. (#33)
 
 ## [1.0.6][Top]
 
@@ -140,13 +140,13 @@
 
 ## [1.0.5][Top]
 
-- Added `itIT` translations. (faniel80)
+- Added `itIT` translations. (Faniel80)
 - Updated `zhTW` translations. (RainbowUI)
 - Updated the `Interface` version for **Retail** to `90002`.
 
 ## [1.0.4][Top]
 
-- Updated the `Interface` version for **Retail** to `90001`.
+- Updated the `Interface` version for **Retail** to `90001`. (#28)
 
 ## [1.0.3][Top]
 
@@ -154,7 +154,7 @@
 
 ## [1.0.1][Top]
 
-- Added `zhTW` translations. (BNS333)
+- Added `zhTW` translations. (BNS333) (#27)
 - Updated the directory structure.
 
 ## [1.0.0][Top]
@@ -162,7 +162,7 @@
 - Added `BackdropTemplate` support.
 - Added **Classic Era** support.
 - Added the `X-WoWI-ID` ToC entry.
-- Updated the `Interface` version for **Retail** to `80300`.
+- Updated the `Interface` version for **Retail** to `80300`. (#23)
 - Updated the `X-Website` ToC entry.
 
 ## [0.1][Top]
