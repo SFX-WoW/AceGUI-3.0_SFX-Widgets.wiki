@@ -2,6 +2,9 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [1.3.2](#130)
+- [1.3.1](#130)
+- [1.3.0](#130)
 - [1.2.9](#129)
 - [1.2.8](#128)
 - [1.2.7](#127)
@@ -27,6 +30,21 @@
 - [0.1](#01)
 
 </p></details>
+
+## [1.3.2][Top]
+
+- Updated the `Interface` version for **Retail** to `100200`. ([#70](../issues/70)
+- Updated the `Interface` version for **Wrath Classic** to `30403`. (#69)
+
+## [1.3.1][Top]
+
+- Updated the `Interface` version for **Retail** to `100107`. (#68)
+- Updated the `Interface` version for **Classic** to `11404`. (#67)
+
+## [1.3.0][Top]
+
+- Updated the `Interface` version for **Retail** to `100105`. (#66)
+- Updated the `Interface` version for **Wrath Classic** to `30402`. (#65)
 
 ## [1.2.9][Top]
 
