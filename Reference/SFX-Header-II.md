@@ -33,6 +33,7 @@ header:SetText("Header Text")
 frame:AddChild(header)
 ```
 
+> [!NOTE]
 > _Reference: [AceGUI-3.0 Tutorial](https://www.curseforge.com/wow/addons/ace3/pages/ace-gui-3-0-tutorial "AceGUI-3.0 Tutorial")_
 
 #### Methods
@@ -41,15 +42,15 @@ The `SFX-Header-II` widget supports the following widget methods.
 
 | Method | Parameter | Default | Description |
 | :----- | :--: | :------ | :---------- |
-| `:SetCenter` | _boolean_ | `nil` | Sets the text alignment. <sup>[[1]](#notes "See the notes.")</sup> |
-| `:SetDisabled` | _boolean_ | `nil` | Sets the disabled state. <sup>[[2]](#notes "See the notes.")</sup> |
-| `:SetText` | _string_ | `""` | Sets the header text. <sup>[[3]](#notes "See the notes.")</sup> |
+| `:SetCenter` | _boolean_ | `nil` | Sets the text alignment. |
+| `:SetDisabled` | _boolean_ | `nil` | Sets the disabled state. |
+| `:SetText` | _string_ | `""` | Sets the header text. |
 
-#### notes
+#### Notes
 
-1. To center the text, pass `true` to the `SetCenter` method.
-2. When disabled, the border will be hidden.
-3. If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
+- To center the text, pass `true` to the `SetCenter` method.
+- When disabled, the border will be hidden.
+- If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
 
 ### [AceConfigDialog-3.0][Top]
 
@@ -73,6 +74,7 @@ local Options = {
 }
 ```
 
+> [!NOTE]
 > _Reference: [AceConfig-3.0 Options Tables](https://www.curseforge.com/wow/addons/ace3/pages/ace-config-3-0-options-tables "AceConfig-3.0 Options Tables")_
 
 #### Fields
@@ -82,15 +84,15 @@ The `SFX-Header-II` widget supports the standard `header` control fields.
 | Field | Type | Value | Description |
 | :---- | :--: | :---- | :---------- |
 | `dialogControl` | _string_ | `"SFX-Header-II"` | Sets the widget type. This must be set to `"SFX-Header-II"`. |
-| `disabled` | _boolean_ | `nil` | Optional. Sets the disabled state. <sup>[[1]](#notes-1 "See the notes.")</sup> |
-| `name` | _string_ | `"Header Text"` | The header text. <sup>[[2]](#notes-1 "See the notes.")</sup> <sup>[[3]](#notes-1 "See the notes.")</sup> |
+| `disabled` | _boolean_ | `nil` | Optional. Sets the disabled state. |
+| `name` | _string_ | `"Header Text"` | The header text. |
 | `type` | _string_ | `"input"` | Sets the control type. This must be set to `"header"`. |
 
 #### Notes
 
-1. When disabled, the border will be hidden.
-2. To center the header's text, add three consecutive greater-than symbols (`>>>`) to the `name` string. Note that all occurrences of this pattern will be removed.
-3. If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
+- When disabled, the border will be hidden.
+- To center the header's text, add three consecutive greater-than symbols (`>>>`) to the `name` string. Note that all occurrences of this pattern will be removed.
+- If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
 
 [//]: # (Links)
 
