@@ -33,6 +33,7 @@ header:SetText("Header Text")
 frame:AddChild(header)
 ```
 
+> [!NOTE]
 > _Reference: [AceGUI-3.0 Tutorial](https://www.curseforge.com/wow/addons/ace3/pages/ace-gui-3-0-tutorial "AceGUI-3.0 Tutorial")_
 
 #### Methods
@@ -73,6 +74,7 @@ local Options = {
 }
 ```
 
+> [!NOTE]
 > _Reference: [AceConfig-3.0 Options Tables](https://www.curseforge.com/wow/addons/ace3/pages/ace-config-3-0-options-tables "AceConfig-3.0 Options Tables")_
 
 #### Fields
