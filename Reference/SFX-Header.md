@@ -45,7 +45,7 @@ The `SFX-Header` widget supports the following widget methods.
 | `:SetDisabled` | _boolean_ | `nil` | Sets the disabled state. <sup>[[2]](#notes "See the notes.")</sup> |
 | `:SetText` | _string_ | `""` | Sets the header text. <sup>[[3]](#notes "See the notes.")</sup> |
 
-#### notes
+#### Notes
 
 1. To center the text, pass `true` to the `SetCenter` method.
 2. When disabled, the border will be hidden.
