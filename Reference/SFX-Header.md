@@ -47,7 +47,7 @@ The `SFX-Header` widget supports the following widget methods.
 
 #### Notes
 
-> [!Note]
+> [!NOTE]
 > 1. To center the text, pass `true` to the `SetCenter` method.
 > 2. When disabled, the border will be hidden.
 > 3. If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
