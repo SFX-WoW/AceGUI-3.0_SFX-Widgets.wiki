@@ -47,10 +47,9 @@ The `SFX-Header` widget supports the following widget methods.
 
 #### Notes
 
-> [!NOTE]
-> - To center the text, pass `true` to the `SetCenter` method.
-> - When disabled, the border will be hidden.
-> - If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
+- To center the text, pass `true` to the `SetCenter` method.
+- When disabled, the border will be hidden.
+- If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
 
 ### [AceConfigDialog-3.0][Top]
 
@@ -83,14 +82,15 @@ The `SFX-Header` widget supports the standard `header` control fields.
 | Field | Type | Value | Description |
 | :---- | :--: | :---- | :---------- |
 | `dialogControl` | _string_ | `"SFX-Header"` | Sets the widget type. This must be set to `"SFX-Header"`. |
-| `disabled` | _boolean_ | `nil` | Optional. Sets the disabled state. <sup>[[1]](#notes-1 "See the notes.")</sup> |
-| `name` | _string_ | `"Header Text"` | The header text. <sup>[[2]](#notes-1 "See the notes.")</sup> <sup>[[3]](#notes-1 "See the notes.")</sup> |
+| `disabled` | _boolean_ | `nil` | Optional. Sets the disabled state. |
+| `name` | _string_ | `"Header Text"` | The header text. |
 | `type` | _string_ | `"input"` | Sets the control type. This must be set to `"header"`. |
 
-> [!NOTE]
-> - When disabled, the border will be hidden.
-> - To center the header's text, add three consecutive greater-than symbols (`>>>`) to the `name` string. Note that all occurrences of this pattern will be removed.
-> - If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
+#### Notes
+
+- When disabled, the border will be hidden.
+- To center the header's text, add three consecutive greater-than symbols (`>>>`) to the `name` string. Note that all occurrences of this pattern will be removed.
+- If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
 
 [//]: # (Links)
 
