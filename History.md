@@ -33,7 +33,7 @@
 
 ## [1.3.2][Top]
 
-- Updated the `Interface` version for **Retail** to `100200`. ([#70](../issues/70))
+- Updated the `Interface` version for **Retail** to `100200`. (#70)
 - Updated the `Interface` version for **Wrath Classic** to `30403`. (#69)
 
 ## [1.3.1][Top]
