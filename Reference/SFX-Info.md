@@ -13,10 +13,6 @@
 
 The `SFX-Info` widget adds a two-column row that can be used to display simple, tabular data. Each instance of the widget produces a single row.
 
-<!--#### Example
-
-![SFX-Info](img/sfx-info.png)-->
-
 ## [Usage][Top]
 
 The `SFX-Info` widget can be used as a standard [AceGUI-3.0] widget or can be referenced in an [AceConfig-3.0] options table.
@@ -35,7 +31,7 @@ frame:AddChild(row)
 ```
 
 > [!NOTE]
-> _Reference: [AceGUI-3.0 Tutorial](https://www.curseforge.com/wow/addons/ace3/pages/ace-gui-3-0-tutorial "AceGUI-3.0 Tutorial")_
+> Reference: [AceGUI-3.0 Tutorial](https://www.curseforge.com/wow/addons/ace3/pages/ace-gui-3-0-tutorial "AceGUI-3.0 Tutorial")
 
 #### Methods
 
@@ -93,7 +89,7 @@ local Options = {
 ```
 
 > [!NOTE]
-> _Reference: [AceConfig-3.0 Options Tables](https://www.curseforge.com/wow/addons/ace3/pages/ace-config-3-0-options-tables "AceConfig-3.0 Options Tables")_
+> Reference: [AceConfig-3.0 Options Tables](https://www.curseforge.com/wow/addons/ace3/pages/ace-config-3-0-options-tables "AceConfig-3.0 Options Tables")
 
 #### Fields
 
@@ -104,7 +100,7 @@ The `SFX-Info` widget supports the standard `input` control fields.
 | `arg` | _variable_ | `-` | Optional. See the notes for details. |
 | `desc` | _string_ | `"Tooltip"` | Optional. The text that appears in the body of the tooltip, if enabled. |
 | `dialogControl` | _string_ | `"SFX-Info"` | Sets the widget type. This must be set to `"SFX-Info"`. |
-| `disabled` | _boolean_ | `nil` | Optional. Sets the disabled state. <sup>[[1]](#notes-1 "See the notes.")</sup> |
+| `disabled` | _boolean_ | `nil` | Optional. Sets the disabled state. |
 | `get` | _function_ | `getFunc` | A function reference for getting the right text. |
 | `name` | _string_ | `"Left Text"` | The text that appears on the left. |
 | `set` | _function_ | `setFunc` | A function reference for setting the right text. |
