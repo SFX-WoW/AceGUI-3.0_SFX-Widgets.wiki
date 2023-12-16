@@ -28,7 +28,7 @@ Libs/AceGUI-3.0_SFX-Widgets:
 
 #### Embedded
 
-To embed the library directly into an add-on, download the [latest release][Release] and include it with the package. Note that this will require manually updating the library whenever a new version is released. If you're using an automated packager, it's recommended to add the following to your `.pkgmeta` to let the packager know that the library is included.
+To embed the library directly into an add-on, download the [latest release] and include it with the package. Note that this will require manually updating the library whenever a new version is released. If you're using an automated packager, it's recommended to add the following to your `.pkgmeta` to let the packager know that the library is included.
 
 ##### .pkgmeta
 
@@ -69,7 +69,7 @@ Add-ons using this library should include it by default. In the event that the l
 
 To install the library manually, follow the steps below. Note that this process will need to be repeated each time a new version is released.
 
-1. Download the [latest release][Release].
+1. Download the [latest release].
 2. Extract the package to the appropriate directory:
     - **Retail:** `World of Warcraft\_retail_\Interface\AddOns`
     - **Classic Era:** `World of Warcraft\_classic_era_\Interface\AddOns`
@@ -78,4 +78,4 @@ To install the library manually, follow the steps below. Note that this process 
 [//]: # (Links)
 
 [Top]: #Top (Top of the Page)
-[Release]: https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets/releases (Latest Release)
+[Latest Release]: https://github.com/SFX-WoW/AceGUI-3.0_SFX-Widgets/releases/latest (Latest Release)
