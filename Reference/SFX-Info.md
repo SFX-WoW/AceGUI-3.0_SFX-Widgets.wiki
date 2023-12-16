@@ -34,6 +34,7 @@ row:SetText("Right Text")
 frame:AddChild(row)
 ```
 
+> [!NOTE]
 > _Reference: [AceGUI-3.0 Tutorial](https://www.curseforge.com/wow/addons/ace3/pages/ace-gui-3-0-tutorial "AceGUI-3.0 Tutorial")_
 
 #### Methods
@@ -46,15 +47,15 @@ The `SFX-Info` widget supports the following widget methods.
 
 | Method | Parameter | Default | Description |
 | :----- | :--: | :------ | :---------- |
-| `:SetColon` | _string_ | `":"` | Sets the column separator. <sup>[[1]](#notes "See the notes.")</sup> |
-| `:SetDisabled` | _boolean_ | `nil` | Sets the disabled state. <sup>[[2]](#notes "See the notes.")</sup> |
+| `:SetColon` | _string_ | `":"` | Sets the column separator. |
+| `:SetDisabled` | _boolean_ | `nil` | Sets the disabled state. |
 | `:SetLabel` | _string_ | `""` | Sets the left text. |
 | `:SetText` | _string_ | `""` | Sets the right text. |
 
 #### Notes
 
-1. The column separator's width is limited to a single character.
-2. When enabled, the widget will display a tooltip. Disabling the widget disables the tooltip.
+- The column separator's width is limited to a single character.
+- When enabled, the widget will display a tooltip. Disabling the widget disables the tooltip.
 
 ### [AceConfigDialog-3.0][Top]
 
@@ -91,6 +92,7 @@ local Options = {
 }
 ```
 
+> [!NOTE]
 > _Reference: [AceConfig-3.0 Options Tables](https://www.curseforge.com/wow/addons/ace3/pages/ace-config-3-0-options-tables "AceConfig-3.0 Options Tables")_
 
 #### Fields
@@ -103,16 +105,16 @@ The `SFX-Info` widget supports the standard `input` control fields.
 | `desc` | _string_ | `"Tooltip"` | Optional. The text that appears in the body of the tooltip, if enabled. |
 | `dialogControl` | _string_ | `"SFX-Info"` | Sets the widget type. This must be set to `"SFX-Info"`. |
 | `disabled` | _boolean_ | `nil` | Optional. Sets the disabled state. <sup>[[1]](#notes-1 "See the notes.")</sup> |
-| `get` | _function_ | `getFunc` | A function reference for getting the right text. <sup>[[2]](#notes-1 "See the notes.")</sup> |
+| `get` | _function_ | `getFunc` | A function reference for getting the right text. |
 | `name` | _string_ | `"Left Text"` | The text that appears on the left. |
-| `set` | _function_ | `setFunc` | A function reference for setting the right text. <sup>[[3]](#notes-1 "See the notes.")</sup> |
+| `set` | _function_ | `setFunc` | A function reference for setting the right text. |
 | `type` | _string_ | `"input"` | Sets the control type. This must be set to `"input"`. |
 
 #### Notes
 
-1. When enabled, the widget will display a tooltip. Disabling the widget disables the tooltip.
-2. In order for the right text to be set properly, a function must be assigned to the `get` field. This can be a custom function that returns the text or it can just be a simple, reusable function that returns the value of `arg`, which can be assigned the value of the right text.
-3. The `set` field is generally used with a function that saves user input. Since this widget doesn't support user input, its recommended to assign a no-op function to this field, if only to prevent an error.
+- When enabled, the widget will display a tooltip. Disabling the widget disables the tooltip.
+- In order for the right text to be set properly, a function must be assigned to the `get` field. This can be a custom function that returns the text or it can just be a simple, reusable function that returns the value of `arg`, which can be assigned the value of the right text.
+- The `set` field is generally used with a function that saves user input. Since this widget doesn't support user input, its recommended to assign a no-op function to this field, if only to prevent an error.
 
 [//]: # (Links)
 
