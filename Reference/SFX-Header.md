@@ -41,9 +41,9 @@ The `SFX-Header` widget supports the following widget methods.
 
 | Method | Parameter | Default | Description |
 | :----- | :--: | :------ | :---------- |
-| `:SetCenter` | _boolean_ | `nil` | Sets the text alignment. <sup>[[1]](#notes "See the notes.")</sup> |
-| `:SetDisabled` | _boolean_ | `nil` | Sets the disabled state. <sup>[[2]](#notes "See the notes.")</sup> |
-| `:SetText` | _string_ | `""` | Sets the header text. <sup>[[3]](#notes "See the notes.")</sup> |
+| `:SetCenter` | _boolean_ | `nil` | Sets the text alignment. |
+| `:SetDisabled` | _boolean_ | `nil` | Sets the disabled state. |
+| `:SetText` | _string_ | `""` | Sets the header text. |
 
 #### Notes
 
@@ -87,11 +87,10 @@ The `SFX-Header` widget supports the standard `header` control fields.
 | `name` | _string_ | `"Header Text"` | The header text. <sup>[[2]](#notes-1 "See the notes.")</sup> <sup>[[3]](#notes-1 "See the notes.")</sup> |
 | `type` | _string_ | `"input"` | Sets the control type. This must be set to `"header"`. |
 
-#### Notes
-
-1. When disabled, the border will be hidden.
-2. To center the header's text, add three consecutive greater-than symbols (`>>>`) to the `name` string. Note that all occurrences of this pattern will be removed.
-3. If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
+> [!NOTE]
+> - When disabled, the border will be hidden.
+> - To center the header's text, add three consecutive greater-than symbols (`>>>`) to the `name` string. Note that all occurrences of this pattern will be removed.
+> - If the text is set to an empty string (`""`), the border will span the entire widget if enabled.
 
 [//]: # (Links)
 
